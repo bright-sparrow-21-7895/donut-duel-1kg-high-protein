@@ -10,6 +10,10 @@ A complete donut recipe for 1 kg of high-protein flour: exact amounts for flour,
 
 The recipe runs 995 characters, inside the 1,000-character cap, and states every time and temperature a beginner needs.
 
+## How the program is put together
+
+`main.py` keeps the recipe in named parts — title, ingredient list, six numbered method steps, toppings and tips — and joins them with single newlines when it writes the entry, so the code reads like the recipe card it produces. A length assertion guards the 1,000-character cap before anything is written.
+
 ## Run it
 
 ```sh
