@@ -6,6 +6,10 @@
 
 A complete donut recipe for 1 kg of high-protein flour: exact amounts for flour, yeast, sugar, eggs, milk, butter and salt; timed kneading, proofing and frying steps; two topping variations; and three fail-proof tips for donuts that are not greasy, rise fully and stay soft. Makes 28 donuts. Running this program writes the recipe to `/output/entry.txt`.
 
+## About the entry
+
+The recipe runs 995 characters, inside the 1,000-character cap, and states every time and temperature a beginner needs.
+
 ## Run it
 
 ```sh

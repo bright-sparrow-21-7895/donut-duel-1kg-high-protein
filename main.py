@@ -1,8 +1,8 @@
 """Donut Duel entry: one complete donut recipe for 1 kg flour.
 
-Writes the recipe text to /output/entry.txt for judging.
+Writes the full recipe text to /output/entry.txt for judging.
 The recipe gives exact amounts, timed kneading, proofing and
-frying steps, two topping variations and three fail-proof tips.
+frying steps, two topping variations and three reliable tips.
 """
 
 import os
